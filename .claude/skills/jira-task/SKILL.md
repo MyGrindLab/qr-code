@@ -30,7 +30,7 @@ Show the draft exactly as it will be filed:
 
 ```
 Type:      Bug          Priority: High          Parent: KAN-1
-Labels:    app-base, bug, area-backend
+Labels:    app-base, bug, area-backend, claude-created
 Summary:   [ABC] Login returns 500 on an empty email
 Links:     relates to KAN-88
 --- description ---

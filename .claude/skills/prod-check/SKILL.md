@@ -51,7 +51,7 @@ A flaky blip is not a bug. For each problem:
 - Duplicate-search Jira (scoped by the project label). Matches a **descoped** issue → report-only as `descoped: KAN-123`, no comment, no new issue (critical ones: tell the user directly). Already tracked (open) → comment on the existing issue with *"Still reproducing on prod, <date>"* + the new evidence instead of refiling.
 
 ## 5. File the bugs
-File every **confirmed** bug at medium or above automatically — this is the point of the run, and each one is backed by two reproductions. Per the format doc: type Bug, summary starting with the `[ABC]` project code, labels (project label, `bug`, area — nothing else), priority from severity, parent, the Bug template with exact steps, environment (prod URL, viewport, browser, logged-in or not), evidence (console error, request method + URL + status, trimmed log lines), and attach or describe the screenshot.
+File every **confirmed** bug at medium or above automatically — this is the point of the run, and each one is backed by two reproductions. Per the format doc: type Bug, summary starting with the `[ABC]` project code, labels (project label, `bug`, area, `claude-created` — nothing else), priority from severity, parent, the Bug template with exact steps, environment (prod URL, viewport, browser, logged-in or not), evidence (console error, request method + URL + status, trimmed log lines), and attach or describe the screenshot.
 
 Lows and intermittents go in the report, not Jira, unless the user asks. **Security-looking issues** (data from another user visible, auth not enforced, secrets in responses): file as **critical**, describe what you observed without a step-by-step exploit, and tell the user immediately — don't wait for the end of the run.
 

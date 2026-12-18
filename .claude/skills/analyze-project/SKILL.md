@@ -62,7 +62,7 @@ Then ask which to file — default offer: **all confirmed + likely at medium or 
 **Security findings:** describe the class of problem and the location; don't paste a working exploit into a shared Jira project.
 
 ## 6. File them
-For each approved finding, create the issue per the format doc: type, summary (starting with the `[ABC]` project code), labels (project label, type, area — nothing else), component, priority, parent, templated description with the evidence and suggested direction. Link findings that depend on each other ("blocks").
+For each approved finding, create the issue per the format doc: type, summary (starting with the `[ABC]` project code), labels (project label, type, area, `claude-created` — nothing else), component, priority, parent, templated description with the evidence and suggested direction. Link findings that depend on each other ("blocks").
 
 Finish with the list of created keys + URLs, a JQL that shows this run (`key in (<created keys>)`), and what you dropped or skipped and why.
 
